@@ -683,6 +683,79 @@ export const POSTS: Post[] = [
     views: 2104, avgWatchTimeSec: 5,
     engagementRate: 2,
     isCollaboration: false,
+  },
+  // ── 2026-11 – post da API Meta ──────────────────────────────────────────
+  {
+    id: 600, type: 'REEL', date: '2026-11-27',
+    caption: 'Hai mai pensato che l’armocromia potesse scegliere il tuo make-up?👀\n\nL’armocromia non serve solo all’armadio. Ogni volto ha i suoi colori. Quando l',
+    topic: 'brand',
+    reach: 870, impressions: null, likes: 24, comments: 2, shares: 1, saves: 2,
+    views: 1273, avgWatchTimeSec: 7,
+    engagementRate: 3.3,
+    isCollaboration: false,
+  },
+  {
+    id: 601, type: 'CAROUSEL', date: '2026-11-26',
+    caption: 'Dopo  il ritorno dei beauty look anni \'90 alla Carolyn Bessette, è il momento di un nuovo trend: il brunette anni \'80 🤎\n\nNon solo il colore, le s',
+    topic: 'brand',
+    reach: 572, impressions: 1308, likes: 11, comments: 0, shares: 1, saves: 1,
+    views: null, avgWatchTimeSec: null,
+    engagementRate: 2.3,
+    isCollaboration: false,
+  },
+  {
+    id: 602, type: 'REEL', date: '2026-11-25',
+    caption: 'Nella giornata internazionale contro la violenza sulle donne vogliamo prenderci un minuto per denunciare cosa viviamo e vediamo in una realtà a preval',
+    topic: 'brand',
+    reach: 1591, impressions: null, likes: 97, comments: 4, shares: 9, saves: 1,
+    views: 2354, avgWatchTimeSec: 15,
+    engagementRate: 7,
+    isCollaboration: false,
+  },
+  {
+    id: 603, type: 'CAROUSEL', date: '2026-11-20',
+    caption: '💊 Farmaci GLP-1 e capelli: cosa c’è di vero di ciò che leggiamo online?\n\nOzempic, Wegovy, Mounjaro: se ne parla tantissimo, e sempre più spesso si ',
+    topic: 'brand',
+    reach: 928, impressions: 2170, likes: 11, comments: 1, shares: 1, saves: 2,
+    views: null, avgWatchTimeSec: null,
+    engagementRate: 1.6,
+    isCollaboration: false,
+  },
+  {
+    id: 604, type: 'REEL', date: '2026-11-18',
+    caption: 'Roma si è tinta dei colori di Deeva🧡\n\nAbbiamo portato un tocco di colore tra le strade della città della Dolce Vita, trasformando i passanti nei pr',
+    topic: 'brand',
+    reach: 1412, impressions: null, likes: 66, comments: 0, shares: 5, saves: 0,
+    views: 2065, avgWatchTimeSec: 7,
+    engagementRate: 5,
+    isCollaboration: false,
+  },
+  {
+    id: 605, type: 'REEL', date: '2026-11-13',
+    caption: 'Roma, siamo in città! ❤️\n\nLa nostra valigia è già tra le meravigliose strade della Capitale, pronta a raggiungere tutte voi!\n\nDeeva arriva a Roma ',
+    topic: 'brand',
+    reach: 1309, impressions: null, likes: 56, comments: 2, shares: 5, saves: 0,
+    views: 1765, avgWatchTimeSec: 6,
+    engagementRate: 4.8,
+    isCollaboration: false,
+  },
+  {
+    id: 606, type: 'REEL', date: '2026-11-06',
+    caption: 'Non siamo solo colleghi. Siamo una community🧡\n\nSiamo quelli che condividono idee, obiettivi, traguardi, ma anche risate, momenti spontanei e pezzi ',
+    topic: 'brand',
+    reach: 2240, impressions: null, likes: 47, comments: 1, shares: 2, saves: 1,
+    views: 3031, avgWatchTimeSec: 8,
+    engagementRate: 2.3,
+    isCollaboration: false,
+  },
+  {
+    id: 607, type: 'REEL', date: '2026-11-02',
+    caption: 'Chi l’ha detto che le trecce le possono fare solo le mamme?😍\n\nDeeva ha voluto creare qualcosa di speciale: un momento tutto dedicato ai papà e alle',
+    topic: 'brand',
+    reach: 3140, impressions: null, likes: 58, comments: 12, shares: 9, saves: 0,
+    views: 4090, avgWatchTimeSec: 8,
+    engagementRate: 2.5,
+    isCollaboration: false,
   }
 ]
 
@@ -872,6 +945,7 @@ export const MONTHLY_HISTORY: MonthlySnapshot[] = [
   { month: '2026-08', label: 'Ago 26', followersEnd: 17212, followersGained: 0, followersLost: 0, totalReach: 321618, totalImpressions: 1743542, avgEngagementRate: 1.6, postsPublished: 8, reelsPublished: 5, storiesPublished: 0, carouselsPublished: 3, totalLikes: 196, totalComments: 21, totalShares: 16, totalSaves: 11 },
   { month: '2026-09', label: 'Set 26', followersEnd: 17590, followersGained: 0, followersLost: 0, totalReach: 319900, totalImpressions: 1485963, avgEngagementRate: 2.2, postsPublished: 8, reelsPublished: 5, storiesPublished: 0, carouselsPublished: 3, totalLikes: 313, totalComments: 4, totalShares: 67, totalSaves: 88 },
   { month: '2026-10', label: 'Ott 26', followersEnd: 18454, followersGained: 0, followersLost: 0, totalReach: 344422, totalImpressions: 1466929, avgEngagementRate: 3.7, postsPublished: 11, reelsPublished: 9, storiesPublished: 0, carouselsPublished: 2, totalLikes: 359, totalComments: 20, totalShares: 24, totalSaves: 12 },
+  { month: '2026-11', label: 'Nov 26', followersEnd: 19546, followersGained: 0, followersLost: 0, totalReach: 356486, totalImpressions: 1377037, avgEngagementRate: 3.6, postsPublished: 8, reelsPublished: 6, storiesPublished: 0, carouselsPublished: 2, totalLikes: 370, totalComments: 22, totalShares: 33, totalSaves: 7 },
 ]
 
 // Follower giornalieri maggio 2026 — start 13.453 (30 apr) → end 14.374 (28 mag) · +921 netto reale
