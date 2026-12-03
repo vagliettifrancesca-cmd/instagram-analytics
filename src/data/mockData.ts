@@ -1060,13 +1060,13 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
     id: 'a1', month: '2026-08', category: 'top', icon: '🏆',
     title: 'Un solo contenuto ha retto tutto il mese',
     body: 'Il reel del 3 agosto ("Ogni giorno il tuo corpo compie un piccolo miracolo") ha 2.803 persone raggiunte, 92 like e un engagement rate del 4,2%: quasi il triplo della media mensile (1,6%). Ha anche il tempo di visione più alto del mese, 10 secondi. È il solo contenuto che abbia funzionato davvero: il secondo miglior reel si ferma al 2%.',
-    metric: '2.803 reach \u00b7 92 like \u00b7 4,2% ER \u00b7 10s di visione',
+    metric: '2.803 reach · 92 like · 4,2% ER · 10s di visione',
   },
   {
     id: 'a2', month: '2026-08', category: 'warning', icon: '🤝',
     title: 'Zero collaborazioni: la copertura organica crolla del 70%',
     body: 'Ad agosto non è uscita nessuna collaborazione, mentre a luglio erano tre. La somma della copertura dei post propri passa da 41.235 a 12.338, cioè -70%. La copertura complessiva del profilo cala molto meno (-11%) perché sostenuta da altre fonti: sono le collaborazioni a portare pubblico nuovo, e ad agosto sono mancate del tutto.',
-    metric: '0 collaborazioni (luglio: 3) \u00b7 copertura post 41.235 \u2192 12.338',
+    metric: '0 collaborazioni (luglio: 3) · copertura post 41.235 \u2192 12.338',
   },
   {
     id: 'a3', month: '2026-08', category: 'warning', icon: '💬',
@@ -1078,7 +1078,7 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
     id: 'a4', month: '2026-08', category: 'trend', icon: '📄',
     title: 'I caroselli non ingranano: nessuno supera l\'1%',
     body: 'I tre caroselli del mese chiudono tutti tra lo 0,9% e l\'1% di engagement rate, contro l\'1-4,2% dei reel. Il più debole è "Kinda Chic scegliere Deeva" (0,9%), che pure aveva raggiunto 1.343 persone: la copertura c\'era, la reazione no. Da capire se il problema è il formato o il fatto che quelle didascalie sono molto più corte.',
-    metric: 'caroselli 0,9-1% ER \u00b7 reel 1-4,2% ER',
+    metric: 'caroselli 0,9-1% ER · reel 1-4,2% ER',
   },
   {
     id: 'a5', month: '2026-08', category: 'opportunity', icon: '🔁',
@@ -1087,7 +1087,7 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
     metric: '7 condivisioni su 16 totali, da un solo contenuto',
   },
   {
-    id: 'a6', month: '2026-08', category: 'warning', icon: '\U0001F4C9',
+    id: 'a6', month: '2026-08', category: 'warning', icon: '📉',
     title: 'Agosto è il mese più debole dell\'anno per coinvolgimento',
     body: 'Il profilo chiude con 3.275 interazioni e un engagement rate dell\'1%: il minimo del 2026 dopo gennaio e febbraio. Non è un problema dei singoli contenuti, che pure raccolgono appena 11 salvataggi fra quelli nuovi: rallenta tutto il profilo, comprese le stories e i post dei mesi precedenti.',
     metric: '3.275 interazioni · ER 1% · minimo dell\'anno dopo gennaio e febbraio',
@@ -1100,7 +1100,7 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
     metric: '15.003 copertura · 76 salvataggi · 55 condivisioni',
   },
   {
-    id: 's2', month: '2026-09', category: 'top', icon: '\U0001F501',
+    id: 's2', month: '2026-09', category: 'top', icon: '🔁',
     title: 'Le condivisioni sul profilo più che raddoppiano',
     body: 'Le condivisioni passano da 275 ad agosto a 665 a settembre e le interazioni complessive risalgono da 3.275 a 4.231. Fra i contenuti nuovi il contributo più grosso arriva dal carosello del 10 settembre, che da solo raccoglie 76 salvataggi e 55 condivisioni: il formato pratico, da tenere da parte, si fa passare ad altri.',
     metric: 'condivisioni 275 → 665 · interazioni 3.275 → 4.231',
@@ -1131,7 +1131,7 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
   },
   // ── Ottobre 2026 ───────────────────────────────────────────────────────
   {
-    id: 'o1', month: '2026-10', category: 'warning', icon: '\U000026A0\U0000FE0F',
+    id: 'o1', month: '2026-10', category: 'warning', icon: '⚠️',
     title: 'Ottobre è il mese più debole dell\'autunno',
     body: 'Le interazioni sul profilo scendono da 4.231 a 3.770 e l\'engagement rate dall\'1,3% all\'1,1%. Guardando solo i contenuti pubblicati il quadro sembrava opposto, perché il loro tasso saliva al 3,7%: ma era un effetto ottico. Quel tasso cresce perché la copertura dei post crolla del 65%, non perché aumenti la reazione. Meno persone raggiunte, non più persone coinvolte.',
     metric: 'interazioni 4.231 → 3.770 · ER 1,3% → 1,1%',
@@ -1149,7 +1149,7 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
     metric: 'copertura dei post 31.816 → 11.189 · massimo del mese 1.711',
   },
   {
-    id: 'o4', month: '2026-10', category: 'trend', icon: '\U0001F516',
+    id: 'o4', month: '2026-10', category: 'trend', icon: '🔖',
     title: 'Le condivisioni si dimezzano, i salvataggi tengono',
     body: 'Dopo il picco di settembre le condivisioni sul profilo tornano da 665 a 346. I salvataggi invece non seguono: salgono da 473 a 535, ed è l\'unico indicatore in controtendenza del mese. Qualcosa continua a essere messo da parte per dopo, anche quando il resto rallenta.',
     metric: 'condivisioni 665 → 346 · salvataggi 473 → 535',
@@ -1192,15 +1192,15 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
     metric: 'visualizzazioni -21% da agosto, follower +13% nello stesso periodo',
   },
   {
-    id: 'n5', month: '2026-11', category: 'top', icon: '\U0001F4AA',
+    id: 'n5', month: '2026-11', category: 'top', icon: '💪',
     title: 'Il mese con più interazioni dall\'inizio dell\'estate',
     body: 'Il profilo raccoglie 5.063 interazioni, il valore più alto da maggio, con l\'engagement rate all\'1,4%. Salvataggi a 594 e condivisioni a 590, entrambi in crescita per il secondo mese di fila. Dopo un ottobre debole il coinvolgimento riparte, e lo fa su tutto il profilo, non solo sui contenuti nuovi.',
     metric: '5.063 interazioni, massimo da maggio · ER 1,4%',
   },
   {
-    id: 'n6', month: '2026-11', category: 'opportunity', icon: '\U0001F4F2',
+    id: 'n6', month: '2026-11', category: 'opportunity', icon: '📲',
     title: 'Le stories lavorano quanto il feed, e portano traffico che il feed non porta',
     body: 'Le 31 stories di novembre raggiungono 10.927 persone e raccolgono 416 interazioni: numeri quasi identici agli 8 post del feed, che fanno 12.062 di copertura e 432 interazioni. Ma sono le stories a muovere le persone: 90 visite al profilo e 26 clic sul link, che dai post non arrivano. E l\'interazione più frequente non è il like (131) ma il tocco sugli adesivi (228): sondaggi, domande e quiz funzionano più di quanto si veda.',
-    metric: '31 stories \u00b7 10.927 copertura \u00b7 228 tocchi sugli adesivi \u00b7 90 visite al profilo',
+    metric: '31 stories · 10.927 copertura · 228 tocchi sugli adesivi · 90 visite al profilo',
   },
 ]
