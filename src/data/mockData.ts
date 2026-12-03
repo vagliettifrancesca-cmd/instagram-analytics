@@ -920,6 +920,40 @@ export const STORIES: Story[] = [
   { id: 329, date: '2026-07-28', caption: 'Ciao Deeve 🧡 Vi teniamo aggiornatə e stiamo lavorando per tornare da voi il prima possibile 🙏🏻', reach: 835, impressions: 1064, exits: 0, replies: 0, tapsForward: 909, tapsBack: 0, linkClicks: null, completionRate: Math.round(835/1064*1000)/10 },
   { id: 330, date: '2026-07-29', caption: "In un settore al femminile, quanto è importante favorire l'imprenditorialità? 🧡", reach: 499, impressions: 616, exits: 0, replies: 0, tapsForward: 527, tapsBack: 0, linkClicks: 8, completionRate: Math.round(499/616*1000)/10 },
   { id: 331, date: '2026-07-30', caption: '🧡 Ciao Deeve✨ Finalmente il nostro numero Whatsapp è stato sbloccato 🩷', reach: 623, impressions: 778, exits: 0, replies: 0, tapsForward: 645, tapsBack: 0, linkClicks: null, completionRate: Math.round(623/778*1000)/10 },
+  // ── Novembre 2026 – export Business Suite ────────────────────────────
+  // exits e tapsBack non sono nel CSV: restano a 0, non sono stati stimati.
+  // completionRate = copertura / visualizzazioni, stessa convenzione dei mesi precedenti.
+  { id: 332, date: '2026-11-01', caption: '', reach: 177, impressions: 206, exits: 0, replies: 0, tapsForward: 150, tapsBack: 0, linkClicks: null, completionRate: 85.9 },
+  { id: 333, date: '2026-11-01', caption: '', reach: 222, impressions: 253, exits: 0, replies: 0, tapsForward: 239, tapsBack: 0, linkClicks: null, completionRate: 87.7 },
+  { id: 334, date: '2026-11-01', caption: '', reach: 187, impressions: 215, exits: 0, replies: 0, tapsForward: 176, tapsBack: 0, linkClicks: null, completionRate: 87.0 },
+  { id: 335, date: '2026-11-05', caption: '', reach: 581, impressions: 716, exits: 0, replies: 0, tapsForward: 529, tapsBack: 0, linkClicks: null, completionRate: 81.1 },
+  { id: 336, date: '2026-11-05', caption: '', reach: 290, impressions: 341, exits: 0, replies: 1, tapsForward: 284, tapsBack: 0, linkClicks: null, completionRate: 85.0 },
+  { id: 337, date: '2026-11-05', caption: '', reach: 248, impressions: 302, exits: 0, replies: 0, tapsForward: 277, tapsBack: 0, linkClicks: 9, completionRate: 82.1 },
+  { id: 338, date: '2026-11-05', caption: '', reach: 232, impressions: 279, exits: 0, replies: 0, tapsForward: 256, tapsBack: 0, linkClicks: null, completionRate: 83.2 },
+  { id: 339, date: '2026-11-09', caption: '', reach: 360, impressions: 453, exits: 0, replies: 1, tapsForward: 349, tapsBack: 0, linkClicks: null, completionRate: 79.5 },
+  { id: 340, date: '2026-11-09', caption: '', reach: 414, impressions: 516, exits: 0, replies: 1, tapsForward: 294, tapsBack: 0, linkClicks: null, completionRate: 80.2 },
+  { id: 341, date: '2026-11-09', caption: '', reach: 296, impressions: 343, exits: 0, replies: 1, tapsForward: 259, tapsBack: 0, linkClicks: null, completionRate: 86.3 },
+  { id: 342, date: '2026-11-11', caption: '🧡', reach: 288, impressions: 380, exits: 0, replies: 1, tapsForward: 328, tapsBack: 0, linkClicks: null, completionRate: 75.8 },
+  { id: 343, date: '2026-11-13', caption: 'Oggi ci trovate in giro per Roma 🧡', reach: 413, impressions: 501, exits: 0, replies: 0, tapsForward: 432, tapsBack: 0, linkClicks: null, completionRate: 82.4 },
+  { id: 344, date: '2026-11-13', caption: 'Ieri formazione con i Deeva Pro romani 🔥 Oggi pronti a partire 🚀🚀🚀', reach: 347, impressions: 436, exits: 0, replies: 0, tapsForward: 329, tapsBack: 0, linkClicks: null, completionRate: 79.6 },
+  { id: 345, date: '2026-11-13', caption: '', reach: 302, impressions: 378, exits: 0, replies: 0, tapsForward: 329, tapsBack: 0, linkClicks: null, completionRate: 79.9 },
+  { id: 346, date: '2026-11-14', caption: '', reach: 465, impressions: 558, exits: 0, replies: 1, tapsForward: 464, tapsBack: 0, linkClicks: null, completionRate: 83.3 },
+  { id: 347, date: '2026-11-15', caption: '', reach: 544, impressions: 659, exits: 0, replies: 1, tapsForward: 392, tapsBack: 0, linkClicks: null, completionRate: 82.5 },
+  { id: 348, date: '2026-11-15', caption: '', reach: 476, impressions: 581, exits: 0, replies: 1, tapsForward: 340, tapsBack: 0, linkClicks: null, completionRate: 81.9 },
+  { id: 349, date: '2026-11-16', caption: '', reach: 378, impressions: 447, exits: 0, replies: 1, tapsForward: 331, tapsBack: 0, linkClicks: 4, completionRate: 84.6 },
+  { id: 350, date: '2026-11-19', caption: '', reach: 530, impressions: 622, exits: 0, replies: 2, tapsForward: 522, tapsBack: 0, linkClicks: null, completionRate: 85.2 },
+  { id: 351, date: '2026-11-23', caption: '', reach: 258, impressions: 317, exits: 0, replies: 0, tapsForward: 282, tapsBack: 0, linkClicks: 4, completionRate: 81.4 },
+  { id: 352, date: '2026-11-23', caption: '', reach: 258, impressions: 343, exits: 0, replies: 1, tapsForward: 284, tapsBack: 0, linkClicks: null, completionRate: 75.2 },
+  { id: 353, date: '2026-11-24', caption: '', reach: 638, impressions: 751, exits: 0, replies: 0, tapsForward: 655, tapsBack: 0, linkClicks: null, completionRate: 85.0 },
+  { id: 354, date: '2026-11-25', caption: '', reach: 281, impressions: 326, exits: 0, replies: 0, tapsForward: 297, tapsBack: 0, linkClicks: null, completionRate: 86.2 },
+  { id: 355, date: '2026-11-27', caption: '', reach: 248, impressions: 301, exits: 0, replies: 0, tapsForward: 263, tapsBack: 0, linkClicks: null, completionRate: 82.4 },
+  { id: 356, date: '2026-11-27', caption: '', reach: 209, impressions: 270, exits: 0, replies: 0, tapsForward: 231, tapsBack: 0, linkClicks: 3, completionRate: 77.4 },
+  { id: 357, date: '2026-11-27', caption: '', reach: 198, impressions: 241, exits: 0, replies: 0, tapsForward: 226, tapsBack: 0, linkClicks: null, completionRate: 82.2 },
+  { id: 358, date: '2026-11-28', caption: '', reach: 627, impressions: 830, exits: 0, replies: 8, tapsForward: 397, tapsBack: 0, linkClicks: null, completionRate: 75.5 },
+  { id: 359, date: '2026-11-28', caption: 'oggi siamo da @manto_torino  coffee and beauty💅', reach: 335, impressions: 468, exits: 0, replies: 0, tapsForward: 273, tapsBack: 0, linkClicks: null, completionRate: 71.6 },
+  { id: 360, date: '2026-11-28', caption: '', reach: 321, impressions: 440, exits: 0, replies: 3, tapsForward: 265, tapsBack: 0, linkClicks: null, completionRate: 73.0 },
+  { id: 361, date: '2026-11-28', caption: '', reach: 436, impressions: 679, exits: 0, replies: 2, tapsForward: 226, tapsBack: 0, linkClicks: null, completionRate: 64.2 },
+  { id: 362, date: '2026-11-30', caption: '', reach: 368, impressions: 437, exits: 0, replies: 0, tapsForward: 323, tapsBack: 0, linkClicks: 6, completionRate: 84.2 }
 ]
 
 // ── Storico mensile (precedenti mesi = stime calibrate su scala reale, mag 2026 = reale) ─
@@ -945,7 +979,7 @@ export const MONTHLY_HISTORY: MonthlySnapshot[] = [
   { month: '2026-08', label: 'Ago 26', followersEnd: 17212, followersGained: 0, followersLost: 0, totalReach: 321618, totalImpressions: 1743543, avgEngagementRate: 1, postsPublished: 8, reelsPublished: 5, storiesPublished: 0, carouselsPublished: 3, totalLikes: 2134, totalComments: 77, totalShares: 275, totalSaves: 469 },
   { month: '2026-09', label: 'Set 26', followersEnd: 17590, followersGained: 0, followersLost: 0, totalReach: 324974, totalImpressions: 1512364, avgEngagementRate: 1.3, postsPublished: 8, reelsPublished: 5, storiesPublished: 0, carouselsPublished: 3, totalLikes: 2337, totalComments: 56, totalShares: 665, totalSaves: 473 },
   { month: '2026-10', label: 'Ott 26', followersEnd: 18454, followersGained: 0, followersLost: 0, totalReach: 344422, totalImpressions: 1466931, avgEngagementRate: 1.1, postsPublished: 11, reelsPublished: 9, storiesPublished: 0, carouselsPublished: 2, totalLikes: 2301, totalComments: 141, totalShares: 346, totalSaves: 535 },
-  { month: '2026-11', label: 'Nov 26', followersEnd: 19546, followersGained: 0, followersLost: 0, totalReach: 356486, totalImpressions: 1377037, avgEngagementRate: 1.4, postsPublished: 8, reelsPublished: 6, storiesPublished: 0, carouselsPublished: 2, totalLikes: 3016, totalComments: 169, totalShares: 590, totalSaves: 594 },
+  { month: '2026-11', label: 'Nov 26', followersEnd: 19546, followersGained: 0, followersLost: 0, totalReach: 356486, totalImpressions: 1377037, avgEngagementRate: 1.4, postsPublished: 8, reelsPublished: 6, storiesPublished: 31, carouselsPublished: 2, totalLikes: 3016, totalComments: 169, totalShares: 590, totalSaves: 594 },
 ]
 
 // Follower giornalieri maggio 2026 — start 13.453 (30 apr) → end 14.374 (28 mag) · +921 netto reale
@@ -1160,9 +1194,9 @@ export const AUTO_INSIGHTS: AutoInsight[] = [
     metric: '5.063 interazioni, massimo da maggio · ER 1,4%',
   },
   {
-    id: 'n6', month: '2026-11', category: 'warning', icon: '❓',
-    title: 'I follower crescono, ma non grazie ai contenuti del feed',
-    body: 'La copertura dei post pubblicati resta a 12.062 persone, un terzo di settembre, e nessun contenuto supera le 3.140. Eppure il profilo guadagna 1.092 follower. Significa che la crescita arriva da altro: sponsorizzate, passaparola, o la visibilità dell\'apertura romana. Da qui non si vede, e conviene verificarlo prima di attribuire il merito al piano editoriale.',
-    metric: 'copertura dei post 12.062 · nuovi follower 1.092',
+    id: 'n6', month: '2026-11', category: 'opportunity', icon: '\U0001F4F2',
+    title: 'Le stories lavorano quanto il feed, e portano traffico che il feed non porta',
+    body: 'Le 31 stories di novembre raggiungono 10.927 persone e raccolgono 416 interazioni: numeri quasi identici agli 8 post del feed, che fanno 12.062 di copertura e 432 interazioni. Ma sono le stories a muovere le persone: 90 visite al profilo e 26 clic sul link, che dai post non arrivano. E l\'interazione più frequente non è il like (131) ma il tocco sugli adesivi (228): sondaggi, domande e quiz funzionano più di quanto si veda.',
+    metric: '31 stories \u00b7 10.927 copertura \u00b7 228 tocchi sugli adesivi \u00b7 90 visite al profilo',
   },
 ]
