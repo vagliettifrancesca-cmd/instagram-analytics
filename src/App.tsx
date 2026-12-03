@@ -2,7 +2,7 @@ import { useState } from 'react'
 import Sidebar from './components/Sidebar'
 import Header from './components/Header'
 import KPICards from './components/KPICards'
-import { FollowerChart, ReachERChart, EngagementStackedChart } from './components/Charts'
+import { ReachERChart, EngagementStackedChart } from './components/Charts'
 import ContentBreakdown from './components/ContentBreakdown'
 import ContentTable from './components/ContentTable'
 import StoriesPanel from './components/StoriesPanel'
@@ -34,10 +34,7 @@ export default function App() {
           {page === 'overview' && (
             <>
               <KPICards current={current} previous={previous} />
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                <FollowerChart />
-                <ReachERChart />
-              </div>
+              <ReachERChart />
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
                 <ContentBreakdown month={month} />
                 <div className="lg:col-span-2"><EngagementStackedChart /></div>

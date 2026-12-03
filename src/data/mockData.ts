@@ -956,11 +956,18 @@ export const STORIES: Story[] = [
   { id: 362, date: '2026-11-30', caption: '', reach: 368, impressions: 437, exits: 0, replies: 0, tapsForward: 323, tapsBack: 0, linkClicks: 6, completionRate: 84.2 }
 ]
 
-// ── Storico mensile (precedenti mesi = stime calibrate su scala reale, mag 2026 = reale) ─
-// NOTA: totalReach = copertura post propri · totalImpressions = visualizzazioni totali incl. collab
+// ── Storico mensile ────────────────────────────────────────────────────────
+// REALI da API Meta per TUTTI i 13 mesi (nov 2025 → nov 2026):
+//   totalReach (copertura unica, period=days_28), totalImpressions (views),
+//   totalLikes/Comments/Shares/Saves e avgEngagementRate (interazioni / copertura).
+//   Sono valori di PROFILO, stories e contenuti vecchi inclusi: gli stessi di Business Suite.
+// NON verificabili, restano come erano:
+//   followersEnd/Gained/Lost — l'API da solo il totale di OGGI, non lo storico.
+//     Attendibili solo da ago 2026 in poi, catturati dalle sincronizzazioni.
+//   storiesPublished — vale solo nei mesi di cui esiste l'export Business Suite.
 export const MONTHLY_HISTORY: MonthlySnapshot[] = [
-  { month: '2025-11', label: 'Nov 25', followersEnd: 10800, followersGained: 420, followersLost: 120, totalReach: 9200,  totalImpressions: 21000, avgEngagementRate: 2.8, postsPublished: 10, reelsPublished: 3, storiesPublished: 20, carouselsPublished: 3, totalLikes: 220, totalComments: 12, totalShares: 18, totalSaves: 18 },
-  { month: '2025-12', label: 'Dic 25', followersEnd: 11400, followersGained: 720, followersLost: 120, totalReach: 15400, totalImpressions: 38000, avgEngagementRate: 3.2, postsPublished: 12, reelsPublished: 4, storiesPublished: 24, carouselsPublished: 3, totalLikes: 380, totalComments: 18, totalShares: 32, totalSaves: 28 },
+  { month: '2025-11', label: 'Nov 25', followersEnd: 10800, followersGained: 420, followersLost: 120, totalReach: 320738,  totalImpressions: 1510327, avgEngagementRate: 0.6, postsPublished: 10, reelsPublished: 3, storiesPublished: 20, carouselsPublished: 3, totalLikes: 1221, totalComments: 60, totalShares: 206, totalSaves: 248 },
+  { month: '2025-12', label: 'Dic 25', followersEnd: 11400, followersGained: 720, followersLost: 120, totalReach: 296124, totalImpressions: 1489813, avgEngagementRate: 0.7, postsPublished: 12, reelsPublished: 4, storiesPublished: 24, carouselsPublished: 3, totalLikes: 1230, totalComments: 65, totalShares: 235, totalSaves: 240 },
   { month: '2026-01', label: 'Gen 26', followersEnd: 11900, followersGained: 580, followersLost: 80, totalReach: 261658, totalImpressions: 1542338, avgEngagementRate: 0.7, postsPublished: 11, reelsPublished: 3, storiesPublished: 22, carouselsPublished: 3, totalLikes: 1086, totalComments: 20, totalShares: 215, totalSaves: 238 },
   { month: '2026-02', label: 'Feb 26', followersEnd: 12600, followersGained: 780, followersLost: 80, totalReach: 286160, totalImpressions: 1290371, avgEngagementRate: 1, postsPublished: 12, reelsPublished: 4, storiesPublished: 26, carouselsPublished: 4, totalLikes: 1634, totalComments: 41, totalShares: 380, totalSaves: 341 },
   { month: '2026-03', label: 'Mar 26', followersEnd: 13200, followersGained: 680, followersLost: 80, totalReach: 315894, totalImpressions: 1830612, avgEngagementRate: 2.6, postsPublished: 13, reelsPublished: 4, storiesPublished: 28, carouselsPublished: 4, totalLikes: 6252, totalComments: 173, totalShares: 569, totalSaves: 625 },
@@ -983,12 +990,9 @@ export const MONTHLY_HISTORY: MonthlySnapshot[] = [
 ]
 
 // Follower giornalieri maggio 2026 — start 13.453 (30 apr) → end 14.374 (28 mag) · +921 netto reale
-export const FOLLOWER_DAILY = Array.from({ length: 28 }, (_, i) => {
-  const base = 13453
-  const day = i + 1
-  const growth = Math.round(base + (921 / 28) * day + Math.sin(day * 0.6) * 30)
-  return { date: `2026-05-${String(day).padStart(2, '0')}`, followers: growth }
-})
+// FOLLOWER_DAILY rimosso: erano 28 giorni di maggio 2026 generati a tavolino,
+// mostrati identici su ogni mese. Meta non espone i follower giornalieri oltre
+// gli ultimi 30 giorni, quindi non sono ricostruibili.
 
 export const AUTO_INSIGHTS: AutoInsight[] = [
   {

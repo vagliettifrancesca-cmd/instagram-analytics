@@ -1,5 +1,5 @@
-import { AreaChart, Area, ComposedChart, Bar, Line, BarChart, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts'
-import { FOLLOWER_DAILY, MONTHLY_HISTORY } from '../data/mockData'
+import { ComposedChart, Bar, Line, BarChart, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts'
+import { MONTHLY_HISTORY } from '../data/mockData'
 
 const TT = ({ active, payload, label }: any) => {
   if (!active || !payload?.length) return null
@@ -15,32 +15,16 @@ const TT = ({ active, payload, label }: any) => {
   )
 }
 
-export function FollowerChart() {
-  const data = FOLLOWER_DAILY.filter((_, i) => i % 3 === 0)
-  return (
-    <div className="bg-surface-800 border border-white/5 rounded-2xl p-5">
-      <div className="flex items-center justify-between mb-5">
-        <div><p className="text-white font-semibold">Andamento Follower</p><p className="text-xs text-gray-500 mt-0.5">Maggio 2026</p></div>
-        <span className="text-emerald-400 text-sm font-medium bg-emerald-400/10 px-3 py-1 rounded-full">+921</span>
-      </div>
-      <ResponsiveContainer width="100%" height={190}>
-        <AreaChart data={data} margin={{ top: 4, right: 4, bottom: 0, left: 0 }}>
-          <defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="5%" stopColor="#FF5740" stopOpacity={0.3}/><stop offset="95%" stopColor="#FF5740" stopOpacity={0}/></linearGradient></defs>
-          <CartesianGrid strokeDasharray="3 3" stroke="#1A141014" />
-          <XAxis dataKey="date" tick={{ fill: '#6F655C', fontSize: 10 }} tickLine={false} axisLine={false} tickFormatter={v => `${v.slice(8)}/05`} />
-          <YAxis tick={{ fill: '#6F655C', fontSize: 10 }} tickLine={false} axisLine={false} domain={['auto','auto']} tickFormatter={v => `${(v/1000).toFixed(1)}K`} width={44} />
-          <Tooltip content={<TT />} />
-          <Area type="monotone" dataKey="followers" name="Follower" stroke="#FF5740" strokeWidth={2} fill="url(#fg)" dot={false} activeDot={{ r: 4, fill: '#FF5740', strokeWidth: 0 }} />
-        </AreaChart>
-      </ResponsiveContainer>
-    </div>
-  )
-}
+// Il grafico dei follower giornalieri e stato rimosso: mostrava sempre maggio
+// 2026, scritto fisso, su qualunque mese si selezionasse. Non e ricostruibile
+// per i mesi passati perche Meta espone follower_count solo per gli ultimi
+// 30 giorni (errore #100 su qualunque data precedente). Meglio niente che un
+// grafico che non si puo giustificare.
 
 export function ReachERChart() {
   return (
     <div className="bg-surface-800 border border-white/5 rounded-2xl p-5">
-      <div className="mb-5"><p className="text-white font-semibold">Reach & Engagement Rate</p><p className="text-xs text-gray-500 mt-0.5">Ultimi 6 mesi</p></div>
+      <div className="mb-5"><p className="text-white font-semibold">Reach & Engagement Rate</p><p className="text-xs text-gray-500 mt-0.5">Nov 2025 → Nov 2026 · dati Meta</p></div>
       <ResponsiveContainer width="100%" height={190}>
         <ComposedChart data={MONTHLY_HISTORY} margin={{ top: 4, right: 4, bottom: 0, left: 0 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#1A141014" />
@@ -59,7 +43,7 @@ export function ReachERChart() {
 export function EngagementStackedChart() {
   return (
     <div className="bg-surface-800 border border-white/5 rounded-2xl p-5">
-      <div className="mb-5"><p className="text-white font-semibold">Engagement mensile</p><p className="text-xs text-gray-500 mt-0.5">Like · Commenti · Salvataggi · Condivisioni</p></div>
+      <div className="mb-5"><p className="text-white font-semibold">Engagement mensile</p><p className="text-xs text-gray-500 mt-0.5">Like · Commenti · Salvataggi · Condivisioni · 13 mesi</p></div>
       <ResponsiveContainer width="100%" height={200}>
         <BarChart data={MONTHLY_HISTORY} margin={{ top: 4, right: 4, bottom: 0, left: 0 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#1A141014" />
