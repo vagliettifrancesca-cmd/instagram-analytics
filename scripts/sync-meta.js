@@ -127,21 +127,26 @@ async function reachUnico(fineMese) {
   }
 }
 
-// ── visualizzazioni totali del mese ───────────────────────────────────────
+// ── totale mensile di una metrica di profilo ──────────────────────────────
+// Riguarda TUTTO il profilo: stories, contenuti dei mesi precedenti che
+// continuano a ricevere interazioni, non solo i post appena pubblicati.
+// Sommare solo i post nuovi dava numeri 10 volte piu bassi di Business Suite
+// (novembre 2026: 432 interazioni contro 5.063 reali).
+//
 // Meta rifiuta finestre superiori a 30 giorni, quindi il mese va spezzato.
-async function viewsTotali(since, until) {
+async function totaleMensile(metrica, since, until) {
   const BLOCCO = GIORNO * 29;
   let totale = 0;
   try {
     for (let da = since; da < until; da += BLOCCO) {
       const a = Math.min(da + BLOCCO, until);
-      const r = await api(`/${IG_ID}/insights?metric=views&period=day&metric_type=total_value&since=${da}&until=${a}`);
+      const r = await api(`/${IG_ID}/insights?metric=${metrica}&period=day&metric_type=total_value&since=${da}&until=${a}`);
       totale += r.data?.[0]?.total_value?.value || 0;
     }
     return totale;
   } catch (e) {
-    console.warn('  ⚠ visualizzazioni del mese non disponibili:', e.message);
-    return 0;
+    console.warn(`  ⚠ ${metrica} del mese non disponibile: ${e.message}`);
+    return null;
   }
 }
 
@@ -263,19 +268,35 @@ async function main() {
 
   console.log('\n📊 Statistiche del profilo...');
   const totalReach       = await reachUnico(until);
-  const totalImpressions = await viewsTotali(since, until);
+  const totalImpressions = await totaleMensile('views', since, until) ?? 0;
   const followersEnd     = await fetchFollowers();
-  console.log(`   copertura unica: ${totalReach.toLocaleString('it-IT')} · visualizzazioni: ${totalImpressions.toLocaleString('it-IT')} · follower: ${followersEnd.toLocaleString('it-IT')}`);
 
-  const totalLikes    = posts.reduce((s, p) => s + p.likes,    0);
-  const totalComments = posts.reduce((s, p) => s + p.comments, 0);
-  const totalShares   = posts.reduce((s, p) => s + p.shares,   0);
-  const totalSaves    = posts.reduce((s, p) => s + p.saves,    0);
+  // interazioni dell'INTERO profilo, le stesse che mostra Business Suite
+  const interazioni = await totaleMensile('total_interactions', since, until);
+  const accLikes    = await totaleMensile('likes',    since, until);
+  const accComments = await totaleMensile('comments', since, until);
+  const accShares   = await totaleMensile('shares',   since, until);
+  const accSaves    = await totaleMensile('saves',    since, until);
+  console.log(`   copertura ${totalReach.toLocaleString('it-IT')} · visualizzazioni ${totalImpressions.toLocaleString('it-IT')} · interazioni ${(interazioni ?? 0).toLocaleString('it-IT')} · follower ${followersEnd.toLocaleString('it-IT')}`);
+
+  // se una metrica di profilo non arriva, ripiego sulla somma dei post:
+  // meglio un numero stretto che zero, ma viene segnalato nel log
+  const totalLikes    = accLikes    ?? posts.reduce((s, p) => s + p.likes,    0);
+  const totalComments = accComments ?? posts.reduce((s, p) => s + p.comments, 0);
+  const totalShares   = accShares   ?? posts.reduce((s, p) => s + p.shares,   0);
+  const totalSaves    = accSaves    ?? posts.reduce((s, p) => s + p.saves,    0);
+  if ([accLikes, accComments, accShares, accSaves].some(v => v === null)) {
+    console.warn('  ⚠ alcune metriche di profilo mancano: uso la somma dei soli post nuovi,');
+    console.warn('    che e molto piu bassa di quanto mostra Business Suite.');
+  }
   const reelsCount    = posts.filter(p => p.type === 'REEL').length;
   const carouselCount = posts.filter(p => p.type === 'CAROUSEL').length;
-  const avgER         = posts.length
-    ? Math.round(posts.reduce((s, p) => s + p.engagementRate, 0) / posts.length * 10) / 10
-    : 0;
+  // engagement rate del PROFILO: interazioni totali diviso copertura.
+  // La media dei tassi dei singoli post dava un numero gonfiato nei mesi con
+  // pochi contenuti e poca copertura (ottobre 2026: 3,7% contro 1,1% reale).
+  const avgER = (interazioni !== null && totalReach > 0)
+    ? Math.round((interazioni / totalReach) * 1000) / 10
+    : (posts.length ? Math.round(posts.reduce((s, p) => s + p.engagementRate, 0) / posts.length * 10) / 10 : 0);
 
   // Like e commenti arrivano insieme al contenuto; copertura, salvataggi e
   // condivisioni solo dalle statistiche. Se la copertura è zero ovunque, Meta

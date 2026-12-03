@@ -17,7 +17,9 @@ import { MONTHLY_HISTORY } from './data/mockData'
 type Page = 'overview' | 'performance' | 'stories' | 'report' | 'collaborazioni' | 'settings'
 
 export default function App() {
-  const [month, setMonth] = useState('2026-07')
+  // si apre sempre sull'ultimo mese disponibile: scriverlo a mano significava
+  // ritrovarsi la dashboard ferma a luglio quattro mesi dopo
+  const [month, setMonth] = useState(MONTHLY_HISTORY[MONTHLY_HISTORY.length - 1].month)
   const [page, setPage] = useState<Page>('overview')
   const idx = MONTHLY_HISTORY.findIndex(m => m.month === month)
   const current = MONTHLY_HISTORY[idx]
